@@ -1,0 +1,12 @@
+{
+  "name": "BetterChatButtons",
+  "description": "Hide gift and voice buttons in the chat input.",
+  "authors": [
+    {
+      "name": "BetterChatButtons"
+    }
+  ],
+  "main": "index.js",
+  "hash": "472de242c7f95a4a16f91d0f5112691c2fc16cc038a72c2e2365a845192d77ea",
+  "version": "1.0.0"
+}
